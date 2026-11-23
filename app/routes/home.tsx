@@ -1,5 +1,6 @@
+import Markdown from "react-markdown";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -8,6 +9,11 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
+import About, {metadata} from "@/public/about.md"
+
 export default function Home() {
-  return <Welcome />;
+  console.log(metadata)
+  return <main>
+    <About/>
+  </main>
 }
