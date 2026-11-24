@@ -1,6 +1,6 @@
 import { reactRouter } from "@react-router/dev/vite";
 import { defineConfig } from "vite";
-import markdownImporter from "./markdownImporter/importer.ts";
+import markdownImporter from "./plugins/markdownImporter/importer.ts";
 
 export default defineConfig({
   plugins: [

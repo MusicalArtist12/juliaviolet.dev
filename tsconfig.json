@@ -4,7 +4,7 @@
     "**/.server/**/*",
     "**/.client/**/*",
     ".react-router/types/**/*",
-    "./markdownImporter/types.d.ts"
+    "plugins/markdownImporter/types.d.ts"
   ],
   "compilerOptions": {
     "lib": ["DOM", "DOM.Iterable", "ES2022"],
@@ -17,7 +17,10 @@
     "paths": {
       "~/*": ["./app/*"],
       "@/tooling/*": ["./app/tooling/*"],
-      "@/public/*": ["./app/public/*"]
+      "@/data/*": ["./data/*"],
+      "@/pages/*": ["./data/pages/*"],
+      "@/photos/*": ["./data/photos/*"],
+      "@/projects/*": ["./data/projects/*"],
     },
     "allowImportingTsExtensions": true,
     "esModuleInterop": true,

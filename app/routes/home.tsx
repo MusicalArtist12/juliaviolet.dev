@@ -9,7 +9,7 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
-import About, {metadata} from "@/public/about.md"
+import About, {metadata} from "@/pages/about.md"
 
 export default function Home() {
   console.log(metadata)
