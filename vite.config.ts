@@ -3,7 +3,15 @@ import { defineConfig } from "vite";
 import markdownImporter from "./markdownImporter/importer.ts";
 
 export default defineConfig({
-  plugins: [reactRouter(), markdownImporter()],
+  plugins: [
+    reactRouter(),
+    markdownImporter({
+      reactMarkdownOptions: {
+        remarkPlugins: [],
+        rehypePlugins: [],
+      }
+    })
+  ],
   resolve: {
     tsconfigPaths: true,
   },

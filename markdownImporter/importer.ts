@@ -4,9 +4,11 @@ import path from 'node:path';
 import fs from 'node:fs'
 import {load} from "js-yaml"
 
+import { type Options } from 'react-markdown';
+
 const regex = /\.md$/
 
-export default function markdownImporter() {
+export default function markdownImporter({reactMarkdownOptions} : {reactMarkdownOptions?: Options} = {}) {
   return {
     name: 'markdown-importer',
     resolveId: {
@@ -38,7 +40,8 @@ export default function markdownImporter() {
             export const path = "${id}"
 
             // the second argument here is props
-            export default () => createElement(Markdown, null, ${content});
+
+            export default () => createElement(Markdown, ${JSON.stringify(reactMarkdownOptions)}, ${content});
           `,
           map: {
             mappings: ''
