@@ -1,3 +1,5 @@
+import type { Route } from "./+types/projects";
+
 const projects: Record<string, MarkdownFile> = import.meta.glob('../../data/projects/*.md', { eager: true });
 
 const getFilename = (filePath: string): string => {

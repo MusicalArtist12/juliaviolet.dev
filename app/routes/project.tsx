@@ -22,7 +22,7 @@ export default function Page({ loaderData }: Route.ComponentProps) {
     return (
         <main>
         <h1>{metadata.header.title}</h1>
-        <Project />
+        <Project/>
         </main>
     );
 }

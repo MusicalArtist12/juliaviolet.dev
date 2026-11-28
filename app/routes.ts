@@ -4,6 +4,7 @@ export default [
     layout("./layout.tsx", [
         index("routes/home.tsx"),
         route("projects", "./routes/projects.tsx"),
-        route("projects/:projectName", "./routes/project.tsx")
+        route("projects/:projectName", "./routes/project.tsx"),
+        route("contact", "./routes/contact.tsx")
     ])
 ] satisfies RouteConfig;
