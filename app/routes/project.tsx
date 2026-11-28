@@ -17,11 +17,11 @@ export async function loader({ params }: Route.LoaderArgs) {
 export default function Page({ loaderData }: Route.ComponentProps) {
     const module = projects[loaderData.key];
     const Project = module.default;
-    const { metadata }  = module;
+    const { metadata } = module;
 
     return (
         <main>
-        <h1>{metadata.title}</h1>
+        <h1>{metadata.header.title}</h1>
         <Project />
         </main>
     );

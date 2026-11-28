@@ -9,7 +9,7 @@ declare module '*.md' {
 }
 
 type MarkdownFile = {
-  metadata: Record<string, string>;
+  metadata: Record<string, string | any>;
   content: string;
   path: string;
   default: MarkdownComponent;
