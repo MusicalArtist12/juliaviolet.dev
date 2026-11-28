@@ -4,7 +4,8 @@
     "**/.server/**/*",
     "**/.client/**/*",
     ".react-router/types/**/*",
-    "plugins/markdownImporter/types.d.ts"
+    "plugins/markdownImporter/types.d.ts",
+    "data/types.d.ts"
   ],
   "compilerOptions": {
     "lib": ["DOM", "DOM.Iterable", "ES2022"],

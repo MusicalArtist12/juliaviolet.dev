@@ -11,9 +11,12 @@ export function meta({}: Route.MetaArgs) {
 
 import About, {metadata} from "@/pages/about.md"
 
-export default function Home() {
+export default function Page() {
   console.log(metadata)
+
   return <main>
+    <h1>{metadata.header.title}</h1>
+    <h2>{metadata.header.subtitle}</h2>
     <About/>
   </main>
 }

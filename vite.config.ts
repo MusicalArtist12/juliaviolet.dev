@@ -9,6 +9,11 @@ export default defineConfig({
       reactMarkdownOptions: {
         remarkPlugins: [],
         rehypePlugins: [],
+        components: {
+          h1: "h3",
+          h2: "h4",
+          h3: "h5"
+        }
       }
     })
   ],
