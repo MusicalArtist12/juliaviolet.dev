@@ -1,7 +1,7 @@
 ---
 header:
     title: Juliaviolet.dev v1
-    subtitle: no longer with us
+    subtitle: Depreciated
     photos:
         - Photos/Projects/website.png
         - Photos/Projects/website2.png
@@ -28,11 +28,11 @@ The next big goal for the website is to organize my projects, give them a goal, 
 
 The last goal was to learn web development. I had experience with html/css (*not a ton but I knew a little*) but lacked any javascript experience, which is part of the reason why I chose react and next.js. It seemed simple enough given what i knew about html so I dived in.
 
-The photo below was from 2019, and I clearly didn't know what a `<div>` was.
+The photo below was from 2019, and I clearly didn't know what a `<div>` was. I also made the choice to use Adobe Dreamweaver, for some reason.
 
 
 
-![test](/Photos/Projects/bad_website.png)
+![A photo of a poorly designed website designed using dreamweaver](/Photos/Projects/bad_website.png)
 
 
 # Technical Description
@@ -57,4 +57,4 @@ I'm using MDX to create project and blog posts because markdown is probably the 
 
 # Result
 
-I mean, the result ~~is right here~~ was up for 3 years. I'm quite proud of the outcome. I learned Typescript, React and Next.JS, as well as reinforced my CSS and HTML skills. I do not consider this project *done* by any means, since I plan on coming back to update it as grow and change as a person.
+I mean, the result ~~is right here~~ was up for 3 years. I'm quite proud of the outcome. I learned Typescript, React and Next.JS, as well as reinforced my CSS and HTML skills. I do not consider this project *done* by any means, since I plan on coming back to update it as grow and change as a person. In 2026 I decided to rewrite my website using a different framework for a multitude of reasons.

@@ -80,6 +80,21 @@ header {
 
 }
 
+article {
+    p:has(> img) {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    img {
+        display: block;
+        max-width: 100%;
+        border-radius: 10px;
+    }
+
+}
+
 footer {
     background-color: var(--footer-background);
     border-radius: 10px 10px 0 0 ;

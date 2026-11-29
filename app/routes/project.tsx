@@ -22,6 +22,8 @@ export default function Page({ loaderData }: Route.ComponentProps) {
     // TODO do https://ogp.me/#types published_time and modified_time
 
     const pubDate: Date = new Date(metadata.header.publishDate)
+    const lastEditedDate: Date = new Date(metadata.header.lastEdited)
+
 
     return <main>
       <title>{`${metadata.header.title} | Juliaviolet.dev`}</title>
@@ -32,7 +34,7 @@ export default function Page({ loaderData }: Route.ComponentProps) {
       <meta property="og:type" content="article"/>
       <meta property="article:author" content="Julia Abdel-Monem"/>
       <meta property="article:published_time" content={pubDate.toISOString()}/>
-      <meta property="article:modified_time" content={pubDate.toISOString()}/>
+      <meta property="article:modified_time" content={!Number.isNaN(lastEditedDate.getTime()) ? lastEditedDate.toISOString() : pubDate.toISOString()}/>
       <meta property="article:expiration_time" content=""/>
       <meta property="article:section" content="Technology"/>
       <meta property="article:tags" content=""/>
@@ -40,7 +42,7 @@ export default function Page({ loaderData }: Route.ComponentProps) {
       <article>
         <h1>{metadata.header.title}</h1>
         <h2>{metadata.header.subtitle}</h2>
-        <h3>published: {pubDate.toLocaleDateString()}</h3>
+        <i>Published {pubDate.toLocaleDateString()}.{!Number.isNaN(lastEditedDate.getTime()) ? ` last edited ${lastEditedDate.toLocaleDateString()}.` : ""}</i>
         <Project/>
       </article>
     </main>
