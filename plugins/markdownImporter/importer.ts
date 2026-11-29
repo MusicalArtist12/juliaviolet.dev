@@ -8,6 +8,8 @@ import { type Options } from 'react-markdown';
 
 const regex = /\.md$/
 
+
+
 // basically this creates a module for every single markdown file
 export default function markdownImporter({reactMarkdownOptions} : {reactMarkdownOptions?: Options} = {}) {
   return {
@@ -37,13 +39,17 @@ export default function markdownImporter({reactMarkdownOptions} : {reactMarkdown
             import { createElement } from "react";
             import Markdown from "react-markdown";
 
+            import config from "/markdown.config.ts"
+
             export const metadata = ${metadata}
             export const content = ${content}
             export const path = "${id}"
 
             // the second argument here is props
 
-            export default () => createElement(Markdown, ${JSON.stringify(reactMarkdownOptions)}, ${content});
+            console.log('Loaded markdown config:', config);
+
+            export default () => createElement(Markdown, config, ${content});
           `,
           map: {
             mappings: ''

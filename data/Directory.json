@@ -5,7 +5,7 @@
             "nickname": "Adryd",
             "callsign": "REDACTED",
             "badges": [
-                ["/88x31/adryd.png", 100],
+                ["/88x31/adryd.webp", 100],
                 ["/88x31/adryd_alt.png", 10]
             ],
             "badgeText": "Adryd",
@@ -39,7 +39,7 @@
             "callsign": "K9BRQ",
             "badges": [
                 ["/88x31/breq.png", 100],
-                ["https://breq.dev/badges/breqalt.png", 10]
+                ["/88x31/breqalt.png", 10]
             ],
             "link": "https://breq.dev",
             "colors": ["#ffda00", "#1bb3ff", "#ff42a1"],
@@ -156,6 +156,20 @@
             ],
             "link": "https://moonlight-mod.github.io/",
             "colors": ["#FFFBA6"]
+        }
+    ],
+    "Pride": [
+        {
+            "badge": "/88x31/lesbian.png",
+            "color": ""
+        },
+        {
+            "badge": "/88x31/poly.png",
+            "color": ""
+        },
+        {
+            "badge": "/88x31/trans.png",
+            "color": ""
         }
     ]
 }

@@ -22,6 +22,8 @@ export default function Page({ loaderData }: Route.ComponentProps) {
     return (
         <main>
         <h1>{metadata.header.title}</h1>
+        <h2>{metadata.header.subtitle}</h2>
+        <h3>published: {metadata.header.publishDate}</h3>
         <Project/>
         </main>
     );
