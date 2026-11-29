@@ -19,12 +19,29 @@ export default function Page({ loaderData }: Route.ComponentProps) {
     const Project = module.default;
     const { metadata } = module;
 
-    return (
-        <main>
+    // TODO do https://ogp.me/#types published_time and modified_time
+
+    const pubDate: Date = new Date(metadata.header.publishDate)
+
+    return <main>
+      <title>{`${metadata.header.title} | Juliaviolet.dev`}</title>
+
+      <meta name="description" content={`${metadata.header.subtitle}`}/>
+
+      <meta property="og:title" content={`${metadata.header.title} | Juliaviolet.dev`}/>
+      <meta property="og:type" content="article"/>
+      <meta property="article:author" content="Julia Abdel-Monem"/>
+      <meta property="article:published_time" content={pubDate.toISOString()}/>
+      <meta property="article:modified_time" content={pubDate.toISOString()}/>
+      <meta property="article:expiration_time" content=""/>
+      <meta property="article:section" content="Technology"/>
+      <meta property="article:tags" content=""/>
+
+      <article>
         <h1>{metadata.header.title}</h1>
         <h2>{metadata.header.subtitle}</h2>
-        <h3>published: {metadata.header.publishDate}</h3>
+        <h3>published: {pubDate.toLocaleDateString()}</h3>
         <Project/>
-        </main>
-    );
+      </article>
+    </main>
 }

@@ -1,13 +1,14 @@
 import type { Route } from "./+types/onion";
-
-
-import About, {metadata} from "@/pages/onion.md"
+import Content, {metadata} from "@/pages/onion.md"
 
 export default function Page() {
 
   return <main>
+    <title>Onion | Juliaviolet.dev</title>
+    <meta property="og:title" content="Onion | Juliaviolet.dev"/>
+    <meta name="description" content="My boy onion!"/>
     <h1>{metadata.header.title}</h1>
     <h2>{metadata.header.subtitle}</h2>
-    <About/>
+    <Content/>
   </main>
 }

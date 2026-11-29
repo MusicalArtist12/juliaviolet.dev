@@ -20,7 +20,6 @@
       "@/tooling/*": ["./app/tooling/*"],
       "@/data/*": ["./data/*"],
       "@/pages/*": ["./data/pages/*"],
-      "@/photos/*": ["./data/photos/*"],
       "@/projects/*": ["./data/projects/*"],
     },
     "allowImportingTsExtensions": true,

@@ -31,7 +31,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body>
+      <body style={{height: "100vh", display: "flex", flexDirection: "column"}}>
         {children}
         <ScrollRestoration />
         <Scripts />

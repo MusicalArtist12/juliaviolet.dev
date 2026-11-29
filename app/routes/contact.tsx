@@ -13,7 +13,8 @@ function ContactInfoCard({name, handle, link, logo}: {name: string, handle: stri
 export default function Page() {
     const nodes = data.map(x => ContactInfoCard(x))
 
-    return <div>
+    return <main>
+        <title>Contact | Juliaviolet.dev</title>
         {nodes}
-    </div>
+    </main>
 }

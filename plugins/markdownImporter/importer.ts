@@ -45,10 +45,6 @@ export default function markdownImporter({reactMarkdownOptions} : {reactMarkdown
             export const content = ${content}
             export const path = "${id}"
 
-            // the second argument here is props
-
-            console.log('Loaded markdown config:', config);
-
             export default () => createElement(Markdown, config, ${content});
           `,
           map: {
