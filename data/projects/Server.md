@@ -3,7 +3,7 @@ header:
     title: Server
     subtitle: No, you cannot have a link
     photos:
-        - /ProjectPhotos/server.png
+        - /Photos/Projects/server.png
     publishDate: April 16, 2024
 ---
 

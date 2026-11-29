@@ -3,10 +3,10 @@ header:
     title: Juliaviolet.dev v1
     subtitle: no longer with us
     photos:
-        - /ProjectPhotos/website.png
-        - /ProjectPhotos/website2.png
-        - /ProjectPhotos/website3.png
-        - /ProjectPhotos/website4.png
+        - Photos/Projects/website.png
+        - Photos/Projects/website2.png
+        - Photos/Projects/website3.png
+        - Photos/Projects/website4.png
 
     publishDate: August 11, 2023
     githubLink: https://github.com/MusicalArtist12/Juliaviolet.dev
@@ -30,7 +30,9 @@ The last goal was to learn web development. I had experience with html/css (*not
 
 The photo below was from 2019, and I clearly didn't know what a `<div>` was.
 
-<img src="/ProjectPhotos/bad_website.png" />
+
+
+![test](/Photos/Projects/bad_website.png)
 
 
 # Technical Description

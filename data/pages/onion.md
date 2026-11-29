@@ -1,19 +1,19 @@
 ---
 galleryImages:
-  - "/Onion/onion1.jpg"
-  - "/Onion/onion2.jpg"
-  - "/Onion/onion3.jpg"
-  - "/Onion/onion4.jpg"
-  - "/Onion/onion5.jpg"
-  - "/Onion/onion6.jpg"
-  - "/Onion/onion7.jpg"
-  - "/Onion/onion8.jpg"
-  - "/Onion/onion10.jpg"
-  - "/Onion/onion11.jpg"
-  - "/Onion/onion12.jpg"
-  - "/Onion/onion13.jpg"
-  - "/Onion/onion14.jpg"
-  - "/Onion/onion15.jpg"
+  - "/Photos/Onion/onion1.jpg"
+  - "/Photos/Onion/onion2.jpg"
+  - "/Photos/Onion/onion3.jpg"
+  - "/Photos/Onion/onion4.jpg"
+  - "/Photos/Onion/onion5.jpg"
+  - "/Photos/Onion/onion6.jpg"
+  - "/Photos/Onion/onion7.jpg"
+  - "/Photos/Onion/onion8.jpg"
+  - "/Photos/Onion/onion10.jpg"
+  - "/Photos/Onion/onion11.jpg"
+  - "/Photos/Onion/onion12.jpg"
+  - "/Photos/Onion/onion13.jpg"
+  - "/Photos/Onion/onion14.jpg"
+  - "/Photos/Onion/onion15.jpg"
 header:
   title: Onion!
 ---

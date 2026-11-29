@@ -3,7 +3,7 @@ header:
   title: Repeater Cards
   subtitle: Made for a Callsign Rolodex
   photos:
-    - /ProjectPhotos/rolodex.png
+    - /Photos/Projects/rolodex.png
   publishDate: 'October 7, 2024'
   link: 'https://rolodex.breq.dev'
   githubLink: 'https://github.com/breqdev/callsign-rolodex'

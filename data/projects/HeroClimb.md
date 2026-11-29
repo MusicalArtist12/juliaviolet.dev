@@ -3,7 +3,7 @@ header:
   title: Hero Climb
   subtitle: Presented by Tappa Tappa Keyboard
   photos:
-    - /ProjectPhotos/HeroClimb.png
+    - /Photos/Projects/HeroClimb.png
   publishDate: 'January 13, 2025'
   githubLink: 'https://github.com/theIntethesis/Hero-Climb'
   people:

@@ -2,12 +2,12 @@
 header:
   title: Hi! My name is Julia!
   photos:
-  - "/JuliaPhotos/f2a56a19-2e31-4a73-a831-e6156c5e0e30.jpg"
-  - "/JuliaPhotos/julia-1.png"
-  - "/JuliaPhotos/image-12.png"
-  - "/JuliaPhotos/20240628_163220.jpg"
-  - "/JuliaPhotos/IMG_20260517_091949.jpg"
-  - "/JuliaPhotos/fox.png"
+  - "/Photos/Julia/f2a56a19-2e31-4a73-a831-e6156c5e0e30.jpg"
+  - "/Photos/Julia/julia-1.png"
+  - "/Photos/Julia/image-12.png"
+  - "/Photos/Julia/20240628_163220.jpg"
+  - "/Photos/Julia/IMG_20260517_091949.jpg"
+  - "/Photos/Julia/fox.png"
 ---
 
 I'm a Computer Scientist, Game Developer, and Software Engineer!

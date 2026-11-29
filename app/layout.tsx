@@ -10,15 +10,15 @@ type PrideEntry = typeof Pride[0]
 
 function FriendEightyEight({badges, link, colors, hasOneko} : FriendEntry) {
 
-    return <img key={link} src={`/photos/${badges[0][0]}`}/>
+    return <img key={link} src={`${badges[0][0]}`}/>
 }
 
 function SiteEightyEight({badges, link, colors} : SiteEntry) {
-    return <img key={link} src={`/photos/${badges[0][0]}`}/>
+    return <img key={link} src={`${badges[0][0]}`}/>
 }
 
 function GayEightyEight({badge, color} : PrideEntry) {
-    return <img key="badge" src={`/photos/${badge}`}/>
+    return <img key="badge" src={`${badge}`}/>
 }
 
 
