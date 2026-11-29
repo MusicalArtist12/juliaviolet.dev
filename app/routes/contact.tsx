@@ -11,7 +11,7 @@ function ContactInfoCard({name, handle, link, logo}: {name: string, handle: stri
 }
 
 export default function Page() {
-    const nodes = data.contactInfo.map(x => ContactInfoCard(x))
+    const nodes = data.map(x => ContactInfoCard(x))
 
     return <div>
         {nodes}

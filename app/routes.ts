@@ -5,6 +5,7 @@ export default [
         index("routes/home.tsx"),
         route("projects", "./routes/projects.tsx"),
         route("projects/:projectName", "./routes/project.tsx"),
-        route("contact", "./routes/contact.tsx")
+        route("contact", "./routes/contact.tsx"),
+        route("onion", "./routes/onion.tsx")
     ])
 ] satisfies RouteConfig;

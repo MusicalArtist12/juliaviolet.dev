@@ -12,13 +12,8 @@ export function meta({}: Route.MetaArgs) {
 import About, {metadata} from "@/pages/about.md"
 
 export default function Page() {
-  console.log(metadata)
 
   return <main>
-    <nav>
-      <a href="/projects">projects</a>
-      <a href="/contact">contact</a>
-    </nav>
     <h1>{metadata.header.title}</h1>
     <h2>{metadata.header.subtitle}</h2>
     <About/>

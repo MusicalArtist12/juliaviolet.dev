@@ -1,4 +1,4 @@
-{ "contactInfo": [
+[
 
     {
         "name":"Discord",
@@ -49,5 +49,4 @@
         "link":"authorized_keys.txt",
         "logo":"Git"
     }
-]}
-
+]
