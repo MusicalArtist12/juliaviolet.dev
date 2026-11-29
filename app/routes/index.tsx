@@ -1,10 +1,8 @@
-import Markdown from "react-markdown";
-import type { Route } from "./+types/home";
-
+import type { Route } from "./+types/index";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
+    { title: "Juliaviolet.dev" },
     { name: "description", content: "Welcome to React Router!" },
   ];
 }
