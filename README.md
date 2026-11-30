@@ -13,7 +13,7 @@ TODO LIST:
 - style contact page
 - style projects page
 - add collaborators to project page title card
-- add images to onion page
+- ~~add images to onion page~~
 - add images to home (photos of me)
 - fonts
 - oneko integration

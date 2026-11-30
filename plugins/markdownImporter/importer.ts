@@ -8,10 +8,8 @@ import { type Options } from 'react-markdown';
 
 const regex = /\.md$/
 
-
-
 // basically this creates a module for every single markdown file
-export default function markdownImporter({reactMarkdownOptions} : {reactMarkdownOptions?: Options} = {}) {
+export default function markdownImporter() {
   return {
     name: 'markdown-importer',
     resolveId: {

@@ -68,7 +68,7 @@ header {
         color: var(--background);
         text-decoration: none;
     }
-    border-radius: 0 0 10px 10px;
+    border-radius: 0 0 0.5vw 0.5vw;
     padding: 10px;
 
     nav {
@@ -81,6 +81,7 @@ header {
 }
 
 article {
+    padding: 1em 0 1em 0;
     p:has(> img) {
         display: flex;
         flex-direction: column;
@@ -93,11 +94,32 @@ article {
         border-radius: 10px;
     }
 
+    header {
+        margin: 0 auto 0 auto;
+        width: max-content;
+        display: flex;
+        flex-direction: row;
+        column-gap: 0.5vw;
+        border-radius: 0.5vw;
+        img {
+            height: 20em;
+        }
+        div {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            row-gap: 0.5em;
+            * {
+                padding: 0;
+                margin: 0
+            }
+        }
+    }
 }
 
 footer {
     background-color: var(--footer-background);
-    border-radius: 10px 10px 0 0 ;
+    border-radius: 0.5vw 0.5vw 0 0 ;
     padding: 10px;
     text-align: center;
     div {
@@ -107,5 +129,28 @@ footer {
         grid-template-rows: repeat(auto-fit, 31px);
         column-gap: 10px;
         row-gap: 10px;
+    }
+}
+
+div.gallery {
+    column-count: auto;
+    column-width: 30rem;
+    column-fill: balance;
+    column-gap: 0.5vw;
+    font-size: 0;
+    > figure {
+        width: 100%;
+        height: 100%;
+        display: inline-block;
+        border-radius: 0.5vw;
+        margin: 0 0 0.5vw 0;
+        padding: 0;
+        overflow:hidden;
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
     }
 }

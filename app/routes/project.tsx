@@ -24,6 +24,14 @@ export default function ProjectSpecific({ loaderData }: Route.ComponentProps) {
     const pubDate: Date = new Date(metadata.header.publishDate)
     const lastEditedDate: Date = new Date(metadata.header.lastEdited)
 
+    let gallery = undefined
+
+    if (metadata.galleryImages) {
+      gallery = metadata.galleryImages.map((x: any) => {
+        return <figure id={x}><img src={x}/></figure>
+      })
+    }
+
 
     return <main>
       <title>{`${metadata.header.title} | Juliaviolet.dev`}</title>
@@ -40,10 +48,23 @@ export default function ProjectSpecific({ loaderData }: Route.ComponentProps) {
       <meta property="article:tags" content=""/>
 
       <article>
-        <h1>{metadata.header.title}</h1>
-        <h2>{metadata.header.subtitle}</h2>
-        <i>Published {pubDate.toLocaleDateString()}.{!Number.isNaN(lastEditedDate.getTime()) ? ` last edited ${lastEditedDate.toLocaleDateString()}.` : ""}</i>
+        <header>
+          <img src={metadata.header.thumbnail}/>
+          <div>
+            <h1>{metadata.header.title}</h1>
+            <h2>{metadata.header.subtitle}</h2>
+            <i>Published {pubDate.toLocaleDateString()}.{!Number.isNaN(lastEditedDate.getTime()) ? ` last edited ${lastEditedDate.toLocaleDateString()}.` : ""}</i>
+
+          </div>
+
+        </header>
+
         <Project/>
       </article>
+
+      {gallery != undefined ? <><h2>Gallery</h2><div className="gallery">{gallery}</div></> : undefined}
+
+
+
     </main>
 }

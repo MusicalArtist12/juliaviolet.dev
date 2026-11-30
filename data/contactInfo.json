@@ -19,12 +19,6 @@
         "logo":"Email"
     },
     {
-        "name":"Resume",
-        "handle":"/Resume.pdf",
-        "link":"Resume.pdf",
-        "logo":"Resume"
-    },
-    {
         "name":"Callsign",
         "handle":"KK7TTO",
         "link":"https://wireless2.fcc.gov/UlsApp/UlsSearch/license.jsp?licKey=4964279",
@@ -42,11 +36,5 @@
         "handle":"@Juliaviolet.dev",
         "link":"https://bsky.app/profile/juliaviolet.dev",
         "logo": "Bluesky"
-    },
-    {
-        "name":".ssh/authorized_keys.txt",
-        "handle":"Public Keys",
-        "link":"authorized_keys.txt",
-        "logo":"Git"
     }
 ]

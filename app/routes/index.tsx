@@ -2,6 +2,10 @@ import type { Route } from "./+types/index";
 import About, {metadata} from "@/pages/about.md"
 
 export default function Index() {
+  const images = metadata.header.photos.map((x: any) => {
+    return <figure key={x}><img src={x}/></figure>
+  })
+
   return <main>
     <title>Juliaviolet.dev</title>
     <meta name="description" content="I'm a computer scientist, game developer, and software engineer!"/>
@@ -14,5 +18,9 @@ export default function Index() {
       <h2>{metadata.header.subtitle}</h2>
       <About/>
     </article>
+
+    <div className="gallery">
+      {images}
+    </div>
   </main>
 }

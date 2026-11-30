@@ -2,15 +2,17 @@
 header:
     title: Juliaviolet.dev v1
     subtitle: Depreciated
-    photos:
-        - Photos/Projects/website.png
-        - Photos/Projects/website2.png
-        - Photos/Projects/website3.png
-        - Photos/Projects/website4.png
+    thumbnail: /Photos/Projects/website.png
 
     publishDate: August 11, 2023
     githubLink: https://github.com/MusicalArtist12/Juliaviolet.dev
     lastEdited: November 28, 2026
+galleryImages:
+    - /Photos/Projects/website2.png
+    - /Photos/Projects/website3.png
+    - /Photos/Projects/website4.png
+    - /Photos/Projects/website5.png
+
 ---
 
 
@@ -57,4 +59,4 @@ I'm using MDX to create project and blog posts because markdown is probably the 
 
 # Result
 
-I mean, the result ~~is right here~~ was up for 3 years. I'm quite proud of the outcome. I learned Typescript, React and Next.JS, as well as reinforced my CSS and HTML skills. I do not consider this project *done* by any means, since I plan on coming back to update it as grow and change as a person. In 2026 I decided to rewrite my website using a different framework for a multitude of reasons.
+I mean, the result ~~is right here~~ was up for 3 years. I'm quite proud of the outcome. I learned Typescript, React and Next.JS, as well as reinforced my CSS and HTML skills. I do not consider this project *done* by any means, since I plan on coming back to update it as grow and change as a person. In 2026 I decided to rewrite my website using a different framework because I left this one out of date for too long, and I kept running into problem after problem. It was genuinely easier to start from scratch. I've also decided to move away from Vercel's products for personal reasons.

@@ -2,8 +2,7 @@
 header:
     title: Server
     subtitle: No, you cannot have a link
-    photos:
-        - /Photos/Projects/server.png
+    thumbnail: /Photos/Projects/server.png
     publishDate: April 16, 2024
 ---
 
