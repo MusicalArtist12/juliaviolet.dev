@@ -14,7 +14,7 @@ export async function loader({ params }: Route.LoaderArgs) {
   return { key };
 }
 
-export default function Page({ loaderData }: Route.ComponentProps) {
+export default function ProjectSpecific({ loaderData }: Route.ComponentProps) {
     const module = projects[loaderData.key];
     const Project = module.default;
     const { metadata } = module;

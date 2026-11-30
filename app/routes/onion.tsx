@@ -1,7 +1,7 @@
 import type { Route } from "./+types/onion";
 import Content, {metadata} from "@/pages/onion.md"
 
-export default function Page() {
+export default function Onion() {
 
   return <main>
     <title>Onion | Juliaviolet.dev</title>

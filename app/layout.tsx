@@ -15,11 +15,11 @@ const forcedEightyEightStyle: React.CSSProperties = {
 
 function FriendEightyEight({badges, link, colors, hasOneko} : FriendEntry) {
 
-    return <a href={link}><img key={link} src={`${badges[0][0]}`} style={forcedEightyEightStyle}/></a>
+    return <a href={link} key={link}><img src={`${badges[0][0]}`} style={forcedEightyEightStyle}/></a>
 }
 
 function SiteEightyEight({badges, link, colors} : SiteEntry) {
-    return  <a href={link}><img key={link} src={`${badges[0][0]}`} style={forcedEightyEightStyle}/></a>
+    return  <a href={link} key={link}><img src={`${badges[0][0]}`} style={forcedEightyEightStyle}/></a>
 }
 
 function GayEightyEight({badge, color} : PrideEntry) {

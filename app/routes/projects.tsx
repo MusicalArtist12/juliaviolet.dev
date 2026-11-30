@@ -7,7 +7,7 @@ const getFilename = (filePath: string): string => {
   return filePath.split(/[\\/]/).pop() ?? "";
 };
 
-export default function Page() {
+export default function Projects() {
   const p_nodes = Object.values(projects).map((x, idx) => {
     const name = getFilename(x.path).replace(".md", "")
     return <div key={name}><Link to={`/projects/${name}`}>{x.metadata.header.title}</Link></div>

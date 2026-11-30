@@ -1,7 +1,7 @@
 import type { Route } from "./+types/index";
 import About, {metadata} from "@/pages/about.md"
 
-export default function Page() {
+export default function Index() {
   return <main>
     <title>Juliaviolet.dev</title>
     <meta name="description" content="I'm a computer scientist, game developer, and software engineer!"/>
