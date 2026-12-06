@@ -9,6 +9,10 @@ import {
 
 import type { Route } from "./+types/root";
 
+import "~/styles.css"
+import Header from "./routes/header";
+import Footer from "./routes/footer";
+
 export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
   {
@@ -32,7 +36,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body style={{height: "100vh", display: "flex", flexDirection: "column"}}>
-        {children}
+        <Header/>
+        <div style={{flexGrow: "1"}}>
+          {children}
+        </div>
+        <Footer/>
         <ScrollRestoration />
         <Scripts />
       </body>
@@ -40,6 +48,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
   );
 }
 
+// this is one of the possible children of Layout.
 export default function App() {
   return <Outlet />;
 }

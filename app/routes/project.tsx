@@ -1,11 +1,12 @@
 import type { Route } from "./+types/project";
 import { data } from "react-router";
 
-const projects: Record<string, MarkdownFile> = import.meta.glob('../../data/projects/*.md', { eager: true });
+const projects: Record<string, MarkdownFile> = import.meta.glob('/data/projects/*.md', { eager: true });
 
 // loader is misleading, we're using this to validate the path
+// this is server-side. obviously.
 export async function loader({ params }: Route.LoaderArgs) {
-  const key = `../../data/projects/${params.projectName}.md`;
+  const key = `/data/projects/${params.projectName}.md`;
 
   if (!projects[key]) {
     throw data("Item Not Found", { status: 404 });
