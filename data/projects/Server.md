@@ -1,6 +1,6 @@
 ---
 header:
-    title: Server
+    title: Personal Fileserver
     subtitle: No, you cannot have a link
     thumbnail: /Photos/Projects/server.png
     publishDate: April 16, 2024

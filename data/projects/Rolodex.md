@@ -1,7 +1,7 @@
 ---
 header:
   title: Repeater Cards
-  subtitle: Made for a Callsign Rolodex
+  subtitle: My First Fork and Merge
   thumbnail: /Photos/Projects/rolodex.png
   publishDate: 'October 7, 2024'
   link: 'https://rolodex.breq.dev'

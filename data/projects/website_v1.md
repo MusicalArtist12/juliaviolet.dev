@@ -1,7 +1,7 @@
 ---
 header:
     title: Juliaviolet.dev v1
-    subtitle: Depreciated
+    subtitle: "Error 308"
     thumbnail: /Photos/Projects/website.png
 
     publishDate: August 11, 2023

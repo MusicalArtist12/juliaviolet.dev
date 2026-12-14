@@ -4,37 +4,37 @@
         "name":"Discord",
         "handle":"@MusicalArtist12",
         "link":"https://discord.com/users/394188060125822987",
-        "logo":"glyphs/fa-discord.svg"
+        "logo":"discord"
     },
     {
         "name":"Github",
         "handle":"@MusicalArtist12",
         "link":"https://github.com/MusicalArtist12",
-        "logo":"glyphs/fa-gitgub.svg"
+        "logo":"github"
     },
     {
         "name":"Email",
         "handle":"Julia.Violet@outlook.com",
         "link":"mailto:julia.violet@outlook.com",
-        "logo":"glyphs/fa-email.svg"
+        "logo":"email"
     },
     {
         "name":"Callsign",
         "handle":"KK7TTO",
         "link":"https://wireless2.fcc.gov/UlsApp/UlsSearch/license.jsp?licKey=4964279",
-        "logo": "glyphs/fa-radio.svg"
+        "logo": "radio"
     },
     {
         "name":"Instagram",
         "handle":"@MusicalArtist.12",
         "link":"https://www.instagram.com/musicalartist.12/",
         "description":"for the few people that want it",
-        "logo":"glyphs/fa-instagram.svg"
+        "logo":"instagram"
     },
     {
         "name":"Bluesky",
         "handle":"@Juliaviolet.dev",
         "link":"https://bsky.app/profile/juliaviolet.dev",
-        "logo": "glyphs/fa-bluesky.svg"
+        "logo": "bluesky"
     }
 ]
