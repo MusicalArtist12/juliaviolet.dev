@@ -38,7 +38,7 @@ h1 {
 }
 
 body {
-    max-width: 80%;
+    max-width: min(80%, 125rem);
     margin-left: auto;
     margin-right: auto;
 
@@ -61,22 +61,31 @@ a:hover {
 
 header {
     background-color: var(--header-background);
-
+    text-align: center;
+    img {
+        display: inline;
+        height: 4em;
+    }
 
     a {
         color: var(--font-light);
         text-decoration: none;
         font-size: larger;
     }
+    h1 {
+        color: var(--font-light);
+        margin: 0;
+    }
     a:hover {
         color: var(--font-dark);
 
         text-decoration: none;
     }
-    border-radius: 0 0 0.5vw 0.5vw;
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
     padding: 10px;
 
     nav {
+        align-items: center;
         display: flex;
         flex-direction: row;
         justify-content: center;
@@ -96,7 +105,7 @@ article {
     img {
         display: block;
         max-width: 100%;
-        border-radius: 10px;
+        border-radius: var(--border-radius);
     }
 
     header {
@@ -106,7 +115,7 @@ article {
         display: flex;
         flex-direction: row;
         column-gap: 0.5vw;
-        border-radius: 0.5vw;
+        border-radius: var(--border-radius);
         color: var(--font-light);
         background-color: var(--block-background);
         img {
@@ -127,7 +136,7 @@ article {
 
 footer {
     background-color: var(--footer-background);
-    border-radius: 0.5vw 0.5vw 0 0 ;
+    border-radius: var(--border-radius) var(--border-radius) 0 0 ;
     padding: 10px;
     text-align: center;
     div {
@@ -150,7 +159,7 @@ div.gallery {
     > figure, > a.linkbox {
         width: 100%;
         height: 100%;
-        border-radius: 0.5vw;
+        border-radius: var(--border-radius);
         margin: 0 0 0.5vw 0;
         padding: 0;
         overflow:hidden;
@@ -167,7 +176,6 @@ div.gallery {
             height: 100%;
             object-fit: cover;
         }
-        border: 2px solid var(--block-background);
     }
 }
 
@@ -258,7 +266,7 @@ a.contact-info-card {
     display: flex;
     align-items: center;
     background-color: var(--block-background);
-    border-radius: 0.5vw;
+    border-radius: 1em;
     padding: 1em;
     column-gap: 1em;
 
