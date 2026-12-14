@@ -10,9 +10,24 @@ const getFilename = (filePath: string): string => {
 export default function Projects() {
   const p_nodes = Object.values(projects).map((x, idx) => {
     const name = getFilename(x.path).replace(".md", "")
-    return <figure key={name}><Link to={`/projects/${name}`}><img src={x.metadata.header.thumbnail}/></Link></figure>
+    return <Link to={`/projects/${name}`} className="linkbox" key={name}>
+      <img src={x.metadata.header.thumbnail}/>
+      <div className="hover-container">
+        <div className="hoverer">
+          <h1>
+            {x.metadata.header.title}
+          </h1>
+          <h2>
+            {x.metadata.header.subtitle}
+          </h2>
+          <p>
+            {x.metadata.header.publishDate}
+          </p>
+        </div>
+      </div>
+    </Link>
   })
-  return <main>
+  return <main className="projects">
     <title>Projects | Juliaviolet.dev</title>
     <meta property="og:title" content="Projects | Juliaviolet.dev"/>
     <meta name="description" content="I've made things!"/>

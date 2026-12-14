@@ -57,15 +57,10 @@ export default function ProjectSpecific({ loaderData }: Route.ComponentProps) {
             <i>Published {pubDate.toLocaleDateString()}.{!Number.isNaN(lastEditedDate.getTime()) ? ` last edited ${lastEditedDate.toLocaleDateString()}.` : ""}</i>
 
           </div>
-
         </header>
-
         <Project/>
       </article>
 
       {gallery != undefined ? <><h2>Gallery</h2><div className="gallery">{gallery}</div></> : undefined}
-
-
-
     </main>
 }

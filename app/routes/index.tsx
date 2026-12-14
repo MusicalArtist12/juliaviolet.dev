@@ -6,7 +6,7 @@ export default function Index() {
     return <figure key={x}><img src={x}/></figure>
   })
 
-  return <main>
+  return <main className="index">
     <title>Juliaviolet.dev</title>
     <meta name="description" content="I'm a computer scientist, game developer, and software engineer!"/>
 
