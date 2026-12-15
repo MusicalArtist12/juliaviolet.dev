@@ -30,4 +30,9 @@ article header {
             margin: 0
         }
     }
+
+    h1 {
+        color: var(--font-link)
+    }
+
 }
