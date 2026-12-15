@@ -1,0 +1,17 @@
+article {
+    padding: 1em 0 1em 0;
+
+    p:has(> img) {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+        border-radius: var(--border-radius);
+    }
+
+}

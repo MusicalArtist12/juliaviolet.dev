@@ -1,12 +1,13 @@
 import type { Route } from "./+types/index";
 import About, {metadata} from "@/pages/about.md"
+import  "~/styles/index.css"
 
 export default function Index() {
   const images = metadata.header.photos.map((x: any) => {
     return <figure key={x}><img src={x}/></figure>
   })
 
-  return <main className="index">
+  return <main className={"index"}>
     <title>Juliaviolet.dev</title>
     <meta name="description" content="I'm a computer scientist, game developer, and software engineer!"/>
 

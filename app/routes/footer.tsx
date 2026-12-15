@@ -1,4 +1,5 @@
 import {Friends, Sites, Pride} from '@/data/Directory.json';
+import "~/styles/footer.css"
 
 type FriendEntry = typeof Friends[0]
 type SiteEntry = typeof Sites[0]

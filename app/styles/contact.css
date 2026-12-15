@@ -1,0 +1,36 @@
+main.contact {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1em;
+    padding: 1em 0em;
+}
+
+a.contact-info-card {
+    svg {
+        height: 3em;
+
+        path {
+            fill: var(--font-light);
+            stroke: var(--font-light);
+        }
+    }
+
+    h1,
+    h2 {
+        margin: 0;
+    }
+
+    h2 {
+        color: var(--font-light);
+        font-weight: unset;
+    }
+
+    display: flex;
+    align-items: center;
+    background-color: var(--block-background);
+    border-radius: 1em;
+    padding: 1em;
+    column-gap: 1em;
+
+
+}

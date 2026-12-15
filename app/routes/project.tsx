@@ -1,6 +1,6 @@
 import type { Route } from "./+types/project";
 import { data } from "react-router";
-
+import "~/styles/project.css"
 const projects: Record<string, MarkdownFile> = import.meta.glob('/data/projects/*.md', { eager: true });
 
 // loader is misleading, we're using this to validate the path

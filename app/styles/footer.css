@@ -1,0 +1,15 @@
+footer {
+    background-color: var(--footer-background);
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+    padding: 10px;
+    text-align: center;
+
+    div {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, 88px);
+        justify-content: center;
+        grid-template-rows: repeat(auto-fit, 31px);
+        column-gap: 10px;
+        row-gap: 10px;
+    }
+}

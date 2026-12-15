@@ -9,7 +9,10 @@ import {
 
 import type { Route } from "./+types/root";
 
-import "~/styles.css"
+import "~/styles/styles.css"
+import "~/styles/article.css"
+import "~/styles/gallery.css"
+
 import Header from "./routes/header";
 import Footer from "./routes/footer";
 

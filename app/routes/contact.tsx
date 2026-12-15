@@ -10,6 +10,8 @@ import Instagram from '@/data/glyphs/fa-instagram.svg?react'
 import Radio from '@/data/glyphs/fa-radio.svg?react'
 import { Link } from "react-router";
 
+import "~/styles/contact.css"
+
 const map = {
     "bluesky": <Bluesky/>,
     "discord": <Discord/>,

@@ -1,0 +1,33 @@
+
+article header {
+
+    margin: 0 auto 0 auto;
+    width: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 0.5vw;
+    border-radius: var(--border-radius);
+    color: var(--font-light);
+    background-color: var(--block-background);
+
+    img {
+        height: 20em;
+        width: auto;
+        display: block;
+        object-fit: cover;
+    }
+
+    div {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        row-gap: 0.5em;
+
+        * {
+            padding: 0;
+            margin: 0
+        }
+    }
+}
