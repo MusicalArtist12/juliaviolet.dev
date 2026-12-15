@@ -1,4 +1,4 @@
-website_v2_v2_latest_latest_actual_use_this/README.md
+This is the source code for https://juliaviolet.dev!
 
 # Recommended Reading:
 - https://reactrouter.com/start/framework/routing
@@ -10,8 +10,8 @@ website_v2_v2_latest_latest_actual_use_this/README.md
 default dev url: http://localhost:5173/
 
 TODO LIST:
-- style contact page
-- style projects page
+- ~~style contact page~~
+- ~~style projects page~~
     - add info for each image.
 - add collaborators to project page title card
 - ~~per project gallery~~
