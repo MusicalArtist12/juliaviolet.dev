@@ -28,7 +28,7 @@ function ContactInfoCard({name, handle, link, logo}: {name: string, handle: stri
             : <></>
     }
 
-    return <Link className="contact-info-card" to={link}>
+    return <Link className="contact-info-card" key={link} to={link}>
         <Logo/>
         <div>
             <h1>{name}</h1>
