@@ -10,7 +10,6 @@ header:
   - "/Photos/Julia/funny_fisheye.png"
   - "/Photos/Julia/grad_photo_partners.jpg"
   - "/Photos/Julia/picrew_bluehair.png"
-  - "/Photos/Julia/purple_hair_selfie.jpg"
 ---
 
 I'm a Computer Scientist, Game Developer, and Software Engineer!
